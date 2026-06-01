@@ -1,0 +1,78 @@
+{
+  "common": {
+    "appName": "مكاين",
+    "ok": "حسناً",
+    "cancel": "إلغاء",
+    "retry": "إعادة المحاولة",
+    "save": "حفظ",
+    "logout": "تسجيل الخروج",
+    "profile": "الملف الشخصي",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "editProfile": "تعديل الملف الشخصي",
+    "lightMode": "الوضع الفاتح",
+    "darkMode": "الوضع الداكن",
+    "english": "الإنجليزية",
+    "arabic": "العربية"
+  },
+  "login": {
+    "welcomeBack": "مرحباً بعودتك",
+    "createAccount": "إنشاء حساب",
+    "loginSubtitle": "سجّل الدخول بحسابك للمتابعة",
+    "signupSubtitle": "أنشئ حساباً ببياناتك",
+    "enterName": "أدخل اسمك",
+    "enterEmail": "أدخل بريدك الإلكتروني",
+    "enterPassword": "أدخل كلمة المرور",
+    "keepLoggedIn": "إبقني مسجلاً",
+    "forgotPassword": "هل نسيت كلمة المرور؟",
+    "login": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "guest": "الدخول كضيف",
+    "orContinueWith": "أو المتابعة بواسطة",
+    "google": "المتابعة بواسطة جوجل",
+    "apple": "المتابعة بواسطة أبل",
+    "dontHaveAccount": "ليس لديك حساب؟",
+    "alreadyHaveAccount": "لديك حساب بالفعل؟",
+    "missingNameTitle": "الاسم مطلوب",
+    "missingNameMessage": "يرجى إدخال الاسم."
+  },
+  "feed": {
+    "title": "المنشورات",
+    "createPostTitle": "إنشاء منشور",
+    "writeCaption": "اكتب وصفاً...",
+    "pickMedia": "اختر صورة أو فيديو",
+    "changeMedia": "تغيير الوسائط",
+    "post": "نشر",
+    "postedTitle": "تم النشر",
+    "postedMessage": "تمت إضافة المنشور إلى الصفحة الرئيسية.",
+    "missingMediaTitle": "الوسائط مطلوبة",
+    "missingMediaMessage": "يرجى اختيار صورة أو فيديو.",
+    "noItems": "لا توجد منشورات بعد.",
+    "noComments": "لا توجد تعليقات بعد.",
+    "myPosts": "منشوراتي",
+    "noPosts": "لا توجد منشورات بعد.",
+    "like": "إعجاب",
+    "comment": "تعليق",
+    "share": "مشاركة",
+    "repost": "إعادة نشر"
+  },
+  "comments": {
+    "writeComment": "اكتب تعليقاً...",
+    "send": "إرسال"
+  },
+  "profile": {
+    "defaultBio": "محب للسيارات. مستخدم مكاين.",
+    "changeLanguage": "اللغة",
+    "changeTheme": "المظهر"
+  },
+  "errors": {
+    "unknown": "حدث خطأ ما.",
+    "network": "خطأ في الشبكة. حاول مرة أخرى.",
+    "loginFailed": "فشل تسجيل الدخول. حاول مرة أخرى.",
+    "guestNotAllowed": "لا يُسمح للضيف بتنفيذ هذا الإجراء.",
+    "commentNotAllowed": "لا يمكنك إضافة تعليق.",
+    "feedLoadFailed": "فشل تحميل المنشورات.",
+    "itemNotFound": "المنشور غير موجود."
+  }
+}

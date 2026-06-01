@@ -1,0 +1,78 @@
+{
+  "common": {
+    "appName": "Makayen",
+    "ok": "OK",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "save": "Save",
+    "logout": "Logout",
+    "profile": "Profile",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "editProfile": "Edit Profile",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "english": "English",
+    "arabic": "Arabic"
+  },
+  "login": {
+    "welcomeBack": "Welcome Back",
+    "createAccount": "Create Account",
+    "loginSubtitle": "Login with your account to continue",
+    "signupSubtitle": "Sign up with your details",
+    "enterName": "Enter your name",
+    "enterEmail": "Enter your email",
+    "enterPassword": "Enter your password",
+    "keepLoggedIn": "Keep me logged in",
+    "forgotPassword": "Forgot password?",
+    "login": "Login",
+    "signUp": "Sign Up",
+    "guest": "Continue as guest",
+    "orContinueWith": "Or continue with",
+    "google": "Continue with Google",
+    "apple": "Continue with Apple",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "missingNameTitle": "Missing name",
+    "missingNameMessage": "Please enter your name."
+  },
+  "feed": {
+    "title": "Feed",
+    "createPostTitle": "Create Post",
+    "writeCaption": "Write a caption...",
+    "pickMedia": "Pick image or video",
+    "changeMedia": "Change media",
+    "post": "Post",
+    "postedTitle": "Posted",
+    "postedMessage": "Your post has been added to the feed.",
+    "missingMediaTitle": "Missing media",
+    "missingMediaMessage": "Please choose an image or video.",
+    "noItems": "No items yet.",
+    "noComments": "No comments yet.",
+    "myPosts": "My Posts",
+    "noPosts": "No posts yet.",
+    "like": "Like",
+    "comment": "Comment",
+    "share": "Share",
+    "repost": "Repost"
+  },
+  "comments": {
+    "writeComment": "Write a comment...",
+    "send": "Send"
+  },
+  "profile": {
+    "defaultBio": "Car lover. Makayen user.",
+    "changeLanguage": "Language",
+    "changeTheme": "Theme"
+  },
+  "errors": {
+    "unknown": "Something went wrong.",
+    "network": "Network error. Please try again.",
+    "loginFailed": "Login failed. Please try again.",
+    "guestNotAllowed": "Guests cannot perform this action.",
+    "commentNotAllowed": "You cannot add a comment.",
+    "feedLoadFailed": "Failed to load feed.",
+    "itemNotFound": "Item not found."
+  }
+}
